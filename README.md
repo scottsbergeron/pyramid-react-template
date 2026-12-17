@@ -85,7 +85,7 @@ Run the sequel statements in `backend/SCHEMA.sql` against the MySQL instance.
 
 ### Frontend
 #### Requirements
-Install Node.js https://nodejs.org/en/download/
+Install Node.js 20.19 or newer https://nodejs.org/en/download/
 
 #### Install dependencies
 ```
