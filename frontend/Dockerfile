@@ -1,3 +1,3 @@
-FROM node:12.16.1-stretch
+FROM node:22-bookworm
 
 WORKDIR /usr/src/app
